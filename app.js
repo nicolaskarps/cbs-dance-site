@@ -12,7 +12,7 @@ const schedule=[
 ['Sapateado','Adulto Iniciante','Segundas e Quartas','18h00 às 19h00'],['Sapateado','Kids (Infantil)','Segundas e Quartas','14h30 às 15h30'],['Sapateado','Intermediário','Terças e Quintas','17h30 às 18h30'],
 ['Jazz','Teen (Juvenil)','Segundas e Quartas','17h30 às 18h30'],['Jazz','Intermediário','Segundas e Quartas','18h30 às 19h30'],['Jazz','Adulto','Segundas e Quartas','19h30 às 20h30'],
 ['Jazz Funk','Jazz Funk','Terças e Quintas','18h30 às 19h30'],['Ballet Clássico','Teen (Juvenil)','Segundas e Quartas','16h30 às 17h30'],['Ballet Clássico','Adulto','Segundas e Quartas','20h30 às 21h30'],
-['Contemporâneo','Iniciante','Terças e Quintas','16h30 às 17h30'],['Contemporâneo','Iniciante','Terças e Quintas','20h30 às 21h30'],['Primeira Formação','Primeira Formação','Terças e Quintas','18h30 às 19h15'],
+['Contemporâneo','Iniciante','Terças e Quintas','20h30 às 21h30'],['Primeira Formação','Primeira Formação','Terças e Quintas','18h30 às 19h15'],
 ['K-pop','Teen (Juvenil) / Adulto','Terças e Quintas','17h30 às 18h30'],['K-pop','Teen (Juvenil)','Sextas-feiras','16h30 às 18h00'],['K-pop','Kids (Infantil)','Terças e Quintas','19h30 às 20h30'],
 ['Hip Hop','Teen (Juvenil) / Adulto','Segundas e Quartas','18h30 às 19h30'],['Hip Hop','Adulto / Teen (Juvenil)','Sextas-feiras','18h00 às 19h30'],['Hip Hop','Intermediário','Terças e Quintas','19h30 às 20h30']
 ];
